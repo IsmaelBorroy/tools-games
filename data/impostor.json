@@ -52,6 +52,162 @@
         {
           "palabra": "Canguro",
           "pista": "Australia"
+        },
+        {
+          "palabra": "Tigre",
+          "pista": "Naranja"
+        },
+        {
+          "palabra": "Cebra",
+          "pista": "Pijama"
+        },
+        {
+          "palabra": "Mono",
+          "pista": "Travieso"
+        },
+        {
+          "palabra": "Oso",
+          "pista": "Invierno"
+        },
+        {
+          "palabra": "Lobo",
+          "pista": "Luna"
+        },
+        {
+          "palabra": "Zorro",
+          "pista": "Astucia"
+        },
+        {
+          "palabra": "Conejo",
+          "pista": "Mago"
+        },
+        {
+          "palabra": "Ratón",
+          "pista": "Trampa"
+        },
+        {
+          "palabra": "Vaca",
+          "pista": "Campo"
+        },
+        {
+          "palabra": "Cerdo",
+          "pista": "Barro"
+        },
+        {
+          "palabra": "Oveja",
+          "pista": "Insomnio"
+        },
+        {
+          "palabra": "Gallina",
+          "pista": "Granja"
+        },
+        {
+          "palabra": "Pato",
+          "pista": "Laguna"
+        },
+        {
+          "palabra": "Tiburón",
+          "pista": "Película"
+        },
+        {
+          "palabra": "Ballena",
+          "pista": "Gigante"
+        },
+        {
+          "palabra": "Pulpo",
+          "pista": "Tinta"
+        },
+        {
+          "palabra": "Cocodrilo",
+          "pista": "Lágrimas"
+        },
+        {
+          "palabra": "Serpiente",
+          "pista": "Veneno"
+        },
+        {
+          "palabra": "Araña",
+          "pista": "Techo"
+        },
+        {
+          "palabra": "Mariposa",
+          "pista": "Primavera"
+        },
+        {
+          "palabra": "Hormiga",
+          "pista": "Trabajo"
+        },
+        {
+          "palabra": "Caracol",
+          "pista": "Lluvia"
+        },
+        {
+          "palabra": "Rana",
+          "pista": "Príncipe"
+        },
+        {
+          "palabra": "Loro",
+          "pista": "Charla"
+        },
+        {
+          "palabra": "Águila",
+          "pista": "Bandera"
+        },
+        {
+          "palabra": "Murciélago",
+          "pista": "Cueva"
+        },
+        {
+          "palabra": "Camello",
+          "pista": "Sed"
+        },
+        {
+          "palabra": "Koala",
+          "pista": "Abrazo"
+        },
+        {
+          "palabra": "Panda",
+          "pista": "China"
+        },
+        {
+          "palabra": "Hipopótamo",
+          "pista": "Río"
+        },
+        {
+          "palabra": "Rinoceronte",
+          "pista": "Armadura"
+        },
+        {
+          "palabra": "Gorila",
+          "pista": "Fuerza"
+        },
+        {
+          "palabra": "Ardilla",
+          "pista": "Otoño"
+        },
+        {
+          "palabra": "Foca",
+          "pista": "Aplauso"
+        },
+        {
+          "palabra": "Flamenco",
+          "pista": "Equilibrio"
+        },
+        {
+          "palabra": "Burro",
+          "pista": "Terco"
+        },
+        {
+          "palabra": "Medusa",
+          "pista": "Transparente"
+        },
+        {
+          "palabra": "Lagartija",
+          "pista": "Pared"
+        },
+        {
+          "palabra": "Mosquito",
+          "pista": "Verano"
         }
       ]
     },
@@ -106,6 +262,158 @@
         {
           "palabra": "Panqueque",
           "pista": "Vuelta"
+        },
+        {
+          "palabra": "Ñoquis",
+          "pista": "Día 29"
+        },
+        {
+          "palabra": "Ravioles",
+          "pista": "Abuela"
+        },
+        {
+          "palabra": "Lasaña",
+          "pista": "Capas"
+        },
+        {
+          "palabra": "Fideos",
+          "pista": "Salsa"
+        },
+        {
+          "palabra": "Sopa",
+          "pista": "Resfrío"
+        },
+        {
+          "palabra": "Guiso",
+          "pista": "Invierno"
+        },
+        {
+          "palabra": "Locro",
+          "pista": "Patria"
+        },
+        {
+          "palabra": "Choripán",
+          "pista": "Cancha"
+        },
+        {
+          "palabra": "Pochoclo",
+          "pista": "Película"
+        },
+        {
+          "palabra": "Medialuna",
+          "pista": "Café"
+        },
+        {
+          "palabra": "Alfajor",
+          "pista": "Kiosco"
+        },
+        {
+          "palabra": "Torta",
+          "pista": "Velas"
+        },
+        {
+          "palabra": "Flan",
+          "pista": "Temblor"
+        },
+        {
+          "palabra": "Arroz con leche",
+          "pista": "Canela"
+        },
+        {
+          "palabra": "Tortilla",
+          "pista": "Debate"
+        },
+        {
+          "palabra": "Papas fritas",
+          "pista": "Crujiente"
+        },
+        {
+          "palabra": "Pollo",
+          "pista": "Rotisería"
+        },
+        {
+          "palabra": "Huevo",
+          "pista": "Desayuno"
+        },
+        {
+          "palabra": "Tostada",
+          "pista": "Manteca"
+        },
+        {
+          "palabra": "Sándwich",
+          "pista": "Recreo"
+        },
+        {
+          "palabra": "Pancho",
+          "pista": "Mostaza"
+        },
+        {
+          "palabra": "Ramen",
+          "pista": "Caldo"
+        },
+        {
+          "palabra": "Burrito",
+          "pista": "Envuelto"
+        },
+        {
+          "palabra": "Churros",
+          "pista": "Feria"
+        },
+        {
+          "palabra": "Brownie",
+          "pista": "Nueces"
+        },
+        {
+          "palabra": "Galletitas",
+          "pista": "Paquete"
+        },
+        {
+          "palabra": "Yogur",
+          "pista": "Heladera"
+        },
+        {
+          "palabra": "Queso",
+          "pista": "Rallado"
+        },
+        {
+          "palabra": "Pan",
+          "pista": "Mañana"
+        },
+        {
+          "palabra": "Puré",
+          "pista": "Bebé"
+        },
+        {
+          "palabra": "Manzana",
+          "pista": "Profesor"
+        },
+        {
+          "palabra": "Banana",
+          "pista": "Potasio"
+        },
+        {
+          "palabra": "Frutilla",
+          "pista": "Crema"
+        },
+        {
+          "palabra": "Sandía",
+          "pista": "Semillas"
+        },
+        {
+          "palabra": "Durazno",
+          "pista": "Almíbar"
+        },
+        {
+          "palabra": "Uvas",
+          "pista": "Año Nuevo"
+        },
+        {
+          "palabra": "Palta",
+          "pista": "Verde"
+        },
+        {
+          "palabra": "Ceviche",
+          "pista": "Limón"
         }
       ]
     },
@@ -160,6 +468,162 @@
         {
           "palabra": "Estadio",
           "pista": "Gritos"
+        },
+        {
+          "palabra": "Banco",
+          "pista": "Fila"
+        },
+        {
+          "palabra": "Iglesia",
+          "pista": "Boda"
+        },
+        {
+          "palabra": "Cementerio",
+          "pista": "Flores"
+        },
+        {
+          "palabra": "Farmacia",
+          "pista": "Receta"
+        },
+        {
+          "palabra": "Panadería",
+          "pista": "Madrugada"
+        },
+        {
+          "palabra": "Restaurante",
+          "pista": "Propina"
+        },
+        {
+          "palabra": "Hotel",
+          "pista": "Recepción"
+        },
+        {
+          "palabra": "Parque",
+          "pista": "Picnic"
+        },
+        {
+          "palabra": "Plaza",
+          "pista": "Hamacas"
+        },
+        {
+          "palabra": "Circo",
+          "pista": "Payaso"
+        },
+        {
+          "palabra": "Teatro",
+          "pista": "Telón"
+        },
+        {
+          "palabra": "Discoteca",
+          "pista": "Luces"
+        },
+        {
+          "palabra": "Peluquería",
+          "pista": "Espejo"
+        },
+        {
+          "palabra": "Desierto",
+          "pista": "Espejismo"
+        },
+        {
+          "palabra": "Bosque",
+          "pista": "Cabaña"
+        },
+        {
+          "palabra": "Isla",
+          "pista": "Náufrago"
+        },
+        {
+          "palabra": "Volcán",
+          "pista": "Ceniza"
+        },
+        {
+          "palabra": "Castillo",
+          "pista": "Princesa"
+        },
+        {
+          "palabra": "Cárcel",
+          "pista": "Visita"
+        },
+        {
+          "palabra": "Puerto",
+          "pista": "Grúa"
+        },
+        {
+          "palabra": "Estación de tren",
+          "pista": "Reloj"
+        },
+        {
+          "palabra": "Oficina",
+          "pista": "Jefe"
+        },
+        {
+          "palabra": "Fábrica",
+          "pista": "Turno"
+        },
+        {
+          "palabra": "Granja",
+          "pista": "Tractor"
+        },
+        {
+          "palabra": "Shopping",
+          "pista": "Escaleras"
+        },
+        {
+          "palabra": "Casino",
+          "pista": "Suerte"
+        },
+        {
+          "palabra": "Laboratorio",
+          "pista": "Bata"
+        },
+        {
+          "palabra": "Kiosco",
+          "pista": "Caramelos"
+        },
+        {
+          "palabra": "Lavadero",
+          "pista": "Espuma"
+        },
+        {
+          "palabra": "Pileta",
+          "pista": "Cloro"
+        },
+        {
+          "palabra": "Spa",
+          "pista": "Relax"
+        },
+        {
+          "palabra": "Cueva",
+          "pista": "Eco"
+        },
+        {
+          "palabra": "Faro",
+          "pista": "Noche"
+        },
+        {
+          "palabra": "Puente",
+          "pista": "Río"
+        },
+        {
+          "palabra": "Selva",
+          "pista": "Humedad"
+        },
+        {
+          "palabra": "Polo Norte",
+          "pista": "Regalos"
+        },
+        {
+          "palabra": "Embajada",
+          "pista": "Pasaporte"
+        },
+        {
+          "palabra": "Universidad",
+          "pista": "Apuntes"
+        },
+        {
+          "palabra": "Bar",
+          "pista": "Brindis"
         }
       ]
     },
@@ -214,6 +678,162 @@
         {
           "palabra": "Vela",
           "pista": "Cumpleaños"
+        },
+        {
+          "palabra": "Cuchara",
+          "pista": "Sopa"
+        },
+        {
+          "palabra": "Tenedor",
+          "pista": "Cajón"
+        },
+        {
+          "palabra": "Sartén",
+          "pista": "Mango"
+        },
+        {
+          "palabra": "Taza",
+          "pista": "Desayuno"
+        },
+        {
+          "palabra": "Botella",
+          "pista": "Mensaje"
+        },
+        {
+          "palabra": "Silla",
+          "pista": "Mesa"
+        },
+        {
+          "palabra": "Mesa",
+          "pista": "Familia"
+        },
+        {
+          "palabra": "Cama",
+          "pista": "Despertador"
+        },
+        {
+          "palabra": "Peine",
+          "pista": "Dientes"
+        },
+        {
+          "palabra": "Cepillo de dientes",
+          "pista": "Mañana"
+        },
+        {
+          "palabra": "Toalla",
+          "pista": "Playa"
+        },
+        {
+          "palabra": "Jabón",
+          "pista": "Burbujas"
+        },
+        {
+          "palabra": "Anteojos",
+          "pista": "Lectura"
+        },
+        {
+          "palabra": "Billetera",
+          "pista": "Documentos"
+        },
+        {
+          "palabra": "Lapicera",
+          "pista": "Firma"
+        },
+        {
+          "palabra": "Cuaderno",
+          "pista": "Margen"
+        },
+        {
+          "palabra": "Libro",
+          "pista": "Estante"
+        },
+        {
+          "palabra": "Martillo",
+          "pista": "Caja"
+        },
+        {
+          "palabra": "Destornillador",
+          "pista": "Cajón"
+        },
+        {
+          "palabra": "Escalera",
+          "pista": "Altura"
+        },
+        {
+          "palabra": "Bicicleta",
+          "pista": "Equilibrio"
+        },
+        {
+          "palabra": "Pelota",
+          "pista": "Plaza"
+        },
+        {
+          "palabra": "Globo",
+          "pista": "Fiesta"
+        },
+        {
+          "palabra": "Muñeca",
+          "pista": "Infancia"
+        },
+        {
+          "palabra": "Control remoto",
+          "pista": "Sillón"
+        },
+        {
+          "palabra": "Televisor",
+          "pista": "Noticias"
+        },
+        {
+          "palabra": "Heladera",
+          "pista": "Imán"
+        },
+        {
+          "palabra": "Microondas",
+          "pista": "Pitido"
+        },
+        {
+          "palabra": "Ventilador",
+          "pista": "Verano"
+        },
+        {
+          "palabra": "Calefactor",
+          "pista": "Invierno"
+        },
+        {
+          "palabra": "Auriculares",
+          "pista": "Colectivo"
+        },
+        {
+          "palabra": "Computadora",
+          "pista": "Trabajo"
+        },
+        {
+          "palabra": "Cámara",
+          "pista": "Recuerdo"
+        },
+        {
+          "palabra": "Anillo",
+          "pista": "Compromiso"
+        },
+        {
+          "palabra": "Collar",
+          "pista": "Cuello"
+        },
+        {
+          "palabra": "Sombrero",
+          "pista": "Sol"
+        },
+        {
+          "palabra": "Zapatilla",
+          "pista": "Correr"
+        },
+        {
+          "palabra": "Linterna",
+          "pista": "Apagón"
+        },
+        {
+          "palabra": "Candado",
+          "pista": "Combinación"
         }
       ]
     },
@@ -268,6 +888,162 @@
         {
           "palabra": "Veterinario",
           "pista": "Vacuna"
+        },
+        {
+          "palabra": "Abogado",
+          "pista": "Discusión"
+        },
+        {
+          "palabra": "Juez",
+          "pista": "Martillo"
+        },
+        {
+          "palabra": "Arquitecto",
+          "pista": "Regla"
+        },
+        {
+          "palabra": "Ingeniero",
+          "pista": "Cálculo"
+        },
+        {
+          "palabra": "Enfermero",
+          "pista": "Turno noche"
+        },
+        {
+          "palabra": "Carpintero",
+          "pista": "Aserrín"
+        },
+        {
+          "palabra": "Electricista",
+          "pista": "Corte"
+        },
+        {
+          "palabra": "Plomero",
+          "pista": "Pérdida"
+        },
+        {
+          "palabra": "Albañil",
+          "pista": "Andamio"
+        },
+        {
+          "palabra": "Mecánico",
+          "pista": "Grasa"
+        },
+        {
+          "palabra": "Panadero",
+          "pista": "Madrugada"
+        },
+        {
+          "palabra": "Carnicero",
+          "pista": "Cuchillo"
+        },
+        {
+          "palabra": "Cajero",
+          "pista": "Vuelto"
+        },
+        {
+          "palabra": "Mozo",
+          "pista": "Propina"
+        },
+        {
+          "palabra": "Taxista",
+          "pista": "Tráfico"
+        },
+        {
+          "palabra": "Colectivero",
+          "pista": "Recorrido"
+        },
+        {
+          "palabra": "Cartero",
+          "pista": "Perro"
+        },
+        {
+          "palabra": "Periodista",
+          "pista": "Primicia"
+        },
+        {
+          "palabra": "Fotógrafo",
+          "pista": "Sonrisa"
+        },
+        {
+          "palabra": "Actor",
+          "pista": "Aplausos"
+        },
+        {
+          "palabra": "Cantante",
+          "pista": "Escenario"
+        },
+        {
+          "palabra": "Músico",
+          "pista": "Ensayo"
+        },
+        {
+          "palabra": "Bailarín",
+          "pista": "Puntas"
+        },
+        {
+          "palabra": "Escritor",
+          "pista": "Inspiración"
+        },
+        {
+          "palabra": "Payaso",
+          "pista": "Nariz"
+        },
+        {
+          "palabra": "Mago",
+          "pista": "Sombrero"
+        },
+        {
+          "palabra": "Futbolista",
+          "pista": "Contrato"
+        },
+        {
+          "palabra": "Científico",
+          "pista": "Laboratorio"
+        },
+        {
+          "palabra": "Programador",
+          "pista": "Café"
+        },
+        {
+          "palabra": "Contador",
+          "pista": "Impuestos"
+        },
+        {
+          "palabra": "Secretario",
+          "pista": "Agenda"
+        },
+        {
+          "palabra": "Psicólogo",
+          "pista": "Diván"
+        },
+        {
+          "palabra": "Farmacéutico",
+          "pista": "Receta"
+        },
+        {
+          "palabra": "Agricultor",
+          "pista": "Cosecha"
+        },
+        {
+          "palabra": "Pescador",
+          "pista": "Paciencia"
+        },
+        {
+          "palabra": "Soldado",
+          "pista": "Uniforme"
+        },
+        {
+          "palabra": "Detective",
+          "pista": "Lupa"
+        },
+        {
+          "palabra": "Guardavidas",
+          "pista": "Silbato"
+        },
+        {
+          "palabra": "Niñera",
+          "pista": "Llanto"
         }
       ]
     },
@@ -322,6 +1098,158 @@
         {
           "palabra": "Rugby",
           "pista": "Barro"
+        },
+        {
+          "palabra": "Hockey",
+          "pista": "Hielo"
+        },
+        {
+          "palabra": "Handball",
+          "pista": "Arquero"
+        },
+        {
+          "palabra": "Atletismo",
+          "pista": "Pista"
+        },
+        {
+          "palabra": "Gimnasia",
+          "pista": "Flexibilidad"
+        },
+        {
+          "palabra": "Patinaje",
+          "pista": "Ruedas"
+        },
+        {
+          "palabra": "Remo",
+          "pista": "Amanecer"
+        },
+        {
+          "palabra": "Polo",
+          "pista": "Elegancia"
+        },
+        {
+          "palabra": "Paddle",
+          "pista": "Paredes"
+        },
+        {
+          "palabra": "Karate",
+          "pista": "Cinturón"
+        },
+        {
+          "palabra": "Equitación",
+          "pista": "Botas"
+        },
+        {
+          "palabra": "Escalada",
+          "pista": "Arnés"
+        },
+        {
+          "palabra": "Esgrima",
+          "pista": "Máscara"
+        },
+        {
+          "palabra": "Maratón",
+          "pista": "Kilómetros"
+        },
+        {
+          "palabra": "Pelota",
+          "pista": "Inflador"
+        },
+        {
+          "palabra": "Árbitro",
+          "pista": "Insultos"
+        },
+        {
+          "palabra": "Gol",
+          "pista": "Grito"
+        },
+        {
+          "palabra": "Arco",
+          "pista": "Palo"
+        },
+        {
+          "palabra": "Raqueta",
+          "pista": "Cuerdas"
+        },
+        {
+          "palabra": "Camiseta",
+          "pista": "Número"
+        },
+        {
+          "palabra": "Medalla",
+          "pista": "Podio"
+        },
+        {
+          "palabra": "Trofeo",
+          "pista": "Vitrina"
+        },
+        {
+          "palabra": "Hinchada",
+          "pista": "Bombos"
+        },
+        {
+          "palabra": "Entrenador",
+          "pista": "Pizarra"
+        },
+        {
+          "palabra": "Penal",
+          "pista": "Nervios"
+        },
+        {
+          "palabra": "Tarjeta roja",
+          "pista": "Enojo"
+        },
+        {
+          "palabra": "Mundial",
+          "pista": "Cuatro años"
+        },
+        {
+          "palabra": "Olimpíadas",
+          "pista": "Antorcha"
+        },
+        {
+          "palabra": "Cancha",
+          "pista": "Césped"
+        },
+        {
+          "palabra": "Tribuna",
+          "pista": "Banderas"
+        },
+        {
+          "palabra": "Vestuario",
+          "pista": "Duchas"
+        },
+        {
+          "palabra": "Botines",
+          "pista": "Pasto"
+        },
+        {
+          "palabra": "Silbato",
+          "pista": "Final"
+        },
+        {
+          "palabra": "Campeón",
+          "pista": "Vuelta olímpica"
+        },
+        {
+          "palabra": "Calentamiento",
+          "pista": "Antes"
+        },
+        {
+          "palabra": "Lesión",
+          "pista": "Camilla"
+        },
+        {
+          "palabra": "Capitán",
+          "pista": "Brazalete"
+        },
+        {
+          "palabra": "Offside",
+          "pista": "Polémica"
+        },
+        {
+          "palabra": "Suplente",
+          "pista": "Banco"
         }
       ]
     }

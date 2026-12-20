@@ -30,11 +30,17 @@
   box-shadow: var(--sombra-suave);
   transition: transform 0.25s, box-shadow 0.25s;
 }
-.opcion:hover,
 .opcion:focus-visible {
   transform: translateY(-6px);
   box-shadow: 0 0 0 4px var(--rojo), var(--sombra);
   outline: none;
+}
+
+@media (hover: hover) {
+  .opcion:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 0 4px var(--rojo), var(--sombra);
+  }
 }
 
 /* La tarjeta de juegos va en tinta sumi para contrastar */
@@ -67,15 +73,73 @@
   opacity: 0.8;
 }
 
-@media (max-width: 480px) {
+/* ---------- Celular: tarjetas apiladas en fila (ícono + texto) ---------- */
+@media (max-width: 600px) {
+  .cabecera {
+    margin-top: 1.2rem;
+  }
+  .titulo {
+    font-size: clamp(2.1rem, 10vw, 2.6rem);
+  }
   .opciones {
-    gap: 0.8rem;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+    margin-top: 1.5rem;
   }
   .opcion {
-    padding: 0.8rem;
-    border-radius: 16px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-areas:
+      "icono nombre"
+      "icono desc";
+    align-items: center;
+    column-gap: 1.1rem;
+    row-gap: 0.1rem;
+    aspect-ratio: auto;
+    position: relative;
+    padding: 1.4rem 3rem 1.4rem 1.3rem;
+    border-radius: 18px;
+  }
+  .opcion-icono {
+    grid-area: icono;
+    font-size: 3.2rem;
+  }
+  .opcion-nombre {
+    grid-area: nombre;
+    align-self: end;
+    font-size: clamp(1.4rem, 7vw, 1.7rem);
   }
   .opcion-desc {
-    font-size: 0.8rem;
+    grid-area: desc;
+    align-self: start;
+    text-align: left;
+    font-size: 0.92rem;
+    line-height: 1.4;
+  }
+  .opcion::after {
+    content: "➜";
+    position: absolute;
+    right: 1.2rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.3rem;
+    color: var(--rojo);
+  }
+  .opcion:active {
+    transform: scale(0.98);
+  }
+}
+
+/* Celulares muy angostos (≈320 px) */
+@media (max-width: 360px) {
+  .opcion {
+    column-gap: 0.8rem;
+    padding: 1.2rem 2.6rem 1.2rem 1rem;
+  }
+  .opcion-icono {
+    font-size: 2.6rem;
+  }
+  .opcion::after {
+    right: 0.9rem;
   }
 }

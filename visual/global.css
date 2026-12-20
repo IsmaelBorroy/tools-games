@@ -49,6 +49,9 @@ body {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
+  min-height: 100dvh;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
   font-family: var(--fuente-texto);
   color: var(--sumi);
   background-color: var(--papel);
@@ -182,6 +185,14 @@ h3 {
   background: var(--rojo-oscuro);
   box-shadow: var(--sombra);
 }
+/* Táctil: sin zoom por doble toque ni demora en botones y enlaces */
+a,
+button,
+label,
+input,
+select {
+  touch-action: manipulation;
+}
 .btn:active {
   transform: scale(0.97);
 }
@@ -285,7 +296,8 @@ input[type="radio"] {
   align-items: center;
   flex-wrap: wrap;
 }
-.campo-linea input[type="text"] {
+.campo-linea input[type="text"],
+.campo-linea input[type="url"] {
   flex: 1;
   min-width: 160px;
 }
@@ -389,8 +401,56 @@ input[type="radio"] {
   transition: width 0.25s linear;
 }
 
+/* ---------- Celular ---------- */
 @media (max-width: 600px) {
+  .contenedor {
+    width: calc(100% - 1.5rem);
+    padding: 1rem 0 2rem;
+  }
+  .cabecera {
+    margin: 0.5rem 0 1.5rem;
+  }
+  .titulo {
+    font-size: clamp(1.9rem, 9vw, 2.4rem);
+  }
+  .subtitulo {
+    font-size: 0.95rem;
+    letter-spacing: 0.02em;
+  }
   .tarjeta {
     padding: 1.1rem;
+    margin-bottom: 1rem;
+  }
+  .tarjeta h2 {
+    font-size: 1.15rem;
+  }
+
+  /* Campo + botón siempre en la misma línea */
+  .campo-linea {
+    flex-wrap: nowrap;
+  }
+  .campo-linea input[type="text"],
+  .campo-linea input[type="url"] {
+    min-width: 0;
+    width: 100%;
+  }
+  .campo-linea .btn {
+    flex-shrink: 0;
+    padding-left: 1.1rem;
+    padding-right: 1.1rem;
+  }
+
+  /* Botones más compactos para que entren varios por fila */
+  .btn {
+    padding: 0.7rem 1.1rem;
+  }
+  .btn-grande {
+    padding: 0.85rem 1.6rem;
+  }
+  .fila-botones {
+    gap: 0.5rem;
+  }
+  .pie {
+    padding: 1rem;
   }
 }

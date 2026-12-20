@@ -23,12 +23,22 @@
   transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
   animation-fill-mode: both;
 }
-.boton-cuadro:hover,
 .boton-cuadro:focus-visible {
   transform: translateY(-5px) rotate(-1deg);
   border-color: var(--rojo);
   box-shadow: var(--sombra);
   outline: none;
+}
+
+@media (hover: hover) {
+  .boton-cuadro:hover {
+    transform: translateY(-5px) rotate(-1deg);
+    border-color: var(--rojo);
+    box-shadow: var(--sombra);
+  }
+}
+.boton-cuadro:active {
+  transform: scale(0.97);
 }
 
 .boton-cuadro-icono {

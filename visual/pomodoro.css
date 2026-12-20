@@ -110,6 +110,38 @@
   width: 200px;
 }
 
+@media (max-width: 600px) {
+  .reloj {
+    gap: 1rem;
+    margin-bottom: 1.2rem;
+  }
+  .reloj-circulo {
+    width: min(300px, 80vw);
+  }
+  .presets {
+    margin-bottom: 1.2rem;
+  }
+  .preset {
+    padding-left: 0.9rem;
+    padding-right: 0.9rem;
+  }
+  /* Tiempo personalizado: dos campos lado a lado y "Aplicar" a lo ancho */
+  .personalizado {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.8rem;
+  }
+  .personalizado input {
+    width: 100%;
+  }
+  .personalizado .btn {
+    grid-column: 1 / -1;
+  }
+  .volumen input {
+    width: 100%;
+  }
+}
+
 /* El reproductor existe pero fuera de la vista */
 .yt-oculto {
   position: absolute;

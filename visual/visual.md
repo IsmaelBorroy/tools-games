@@ -22,4 +22,10 @@ Esta carpeta contiene exclusivamente los archivos CSS encargados de la implement
   * Títulos en negro con una pincelada roja debajo.
   * Tarjetas blancas con borde superior negro.
   * Botones: `.btn` (rojo), `.btn-secundario` (contorno negro), `.btn-sumi` (negro), `.btn-dorado` (dorado).
-  * Opciones seleccionadas y chips de jugadores en negro con texto crema.
+  * Opciones seleccionadas y chips de jugadores en negro con texto crema.* **Diseño adaptable (celular primero)**: el sitio se usa sobre todo desde el celular, así que cada página debe verse bien desde 320 px de ancho.
+  * Punto de corte principal: `max-width: 600px` (celular). En `index.css` hay uno extra de `360px` para celulares muy angostos.
+  * En la página principal, las dos opciones son cuadradas en computadora y en el celular pasan a ser filas apiladas (ícono a la izquierda, nombre y descripción a la derecha y una flecha ➜).
+  * En el celular, un campo y su botón (por ejemplo, "Nombre del jugador" + "Agregar") siempre quedan en la misma línea.
+  * Los efectos al pasar el mouse solo se aplican en dispositivos con mouse (`@media (hover: hover)`); en pantallas táctiles se usa un leve achique al tocar.
+  * Los botones y enlaces usan `touch-action: manipulation` para evitar el zoom por doble toque.
+  * Todas las páginas incluyen `<meta name="theme-color" content="#c62d24">` para teñir la barra del navegador en el celular.
