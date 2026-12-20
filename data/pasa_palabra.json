@@ -1,0 +1,45 @@
+{
+  "letras": "ABCDEFGHILMNOPRSTV",
+  "categorias": [
+    {
+      "nombre": "Animales",
+      "icono": "🐾",
+      "palabras": ["Perro", "Gato", "Elefante", "Jirafa", "Tigre", "Delfín", "Oso", "Ratón", "Caballo", "Loro", "Búho", "Nutria", "Vaca", "Mono", "Iguana"]
+    },
+    {
+      "nombre": "Comidas",
+      "icono": "🍽️",
+      "palabras": ["Pizza", "Arroz", "Empanada", "Tarta", "Sopa", "Lasaña", "Milanesa", "Guiso", "Ravioles", "Omelette", "Churros", "Batata", "Helado", "Nachos", "Fideos"]
+    },
+    {
+      "nombre": "Países",
+      "icono": "🌍",
+      "palabras": ["Argentina", "Brasil", "Chile", "Dinamarca", "Egipto", "Francia", "Grecia", "Holanda", "Italia", "Japón", "Marruecos", "Noruega", "Perú", "Suecia", "Turquía"]
+    },
+    {
+      "nombre": "Nombres",
+      "icono": "🙋",
+      "palabras": ["Ana", "Bruno", "Carla", "Diego", "Elena", "Facundo", "Gabriela", "Hugo", "Isabel", "Lucas", "Martina", "Nicolás", "Olivia", "Pablo", "Sofía"]
+    },
+    {
+      "nombre": "Objetos de la casa",
+      "icono": "🏠",
+      "palabras": ["Silla", "Mesa", "Lámpara", "Cama", "Espejo", "Heladera", "Televisor", "Ventana", "Almohada", "Toalla", "Reloj", "Olla", "Puerta", "Sillón", "Escoba"]
+    },
+    {
+      "nombre": "Frutas y verduras",
+      "icono": "🍎",
+      "palabras": ["Manzana", "Banana", "Cebolla", "Durazno", "Espinaca", "Frutilla", "Kiwi", "Lechuga", "Melón", "Naranja", "Papa", "Remolacha", "Sandía", "Tomate", "Uva"]
+    },
+    {
+      "nombre": "Profesiones",
+      "icono": "🧑‍🔧",
+      "palabras": ["Abogado", "Bombero", "Carpintero", "Dentista", "Enfermero", "Fotógrafo", "Granjero", "Ingeniero", "Locutor", "Médico", "Niñera", "Odontólogo", "Panadero", "Sastre", "Taxista"]
+    },
+    {
+      "nombre": "Libre",
+      "icono": "🎲",
+      "palabras": ["Sol", "Montaña", "Libro", "Música", "Nube", "Bicicleta", "Castillo", "Dragón", "Estrella", "Fantasma", "Isla", "Pirata", "Robot", "Tesoro", "Volcán"]
+    }
+  ]
+}

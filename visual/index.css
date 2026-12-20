@@ -1,0 +1,81 @@
+/* index.css — Página principal */
+.cabecera {
+  margin-top: 3rem;
+}
+.titulo {
+  font-size: clamp(2.6rem, 8vw, 4.4rem);
+}
+
+.opciones {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  max-width: 720px;
+  margin: 2rem auto 0;
+}
+
+.opcion {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  aspect-ratio: 1 / 1;
+  padding: 1.5rem;
+  text-decoration: none;
+  color: var(--sumi);
+  background: var(--blanco);
+  border: 2px solid var(--sumi);
+  border-radius: 22px;
+  box-shadow: var(--sombra-suave);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+.opcion:hover,
+.opcion:focus-visible {
+  transform: translateY(-6px);
+  box-shadow: 0 0 0 4px var(--rojo), var(--sombra);
+  outline: none;
+}
+
+/* La tarjeta de juegos va en tinta sumi para contrastar */
+.opcion:nth-child(2) {
+  background: var(--sumi);
+  color: var(--papel);
+}
+
+.opcion-icono {
+  font-size: clamp(3.5rem, 10vw, 5.5rem);
+  line-height: 1;
+}
+.opcion-nombre {
+  font-family: var(--fuente-titulo);
+  font-weight: 800;
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  color: var(--rojo);
+  line-height: 1.2;
+}
+.opcion:nth-child(2) .opcion-nombre {
+  color: var(--rojo-claro);
+}
+.opcion-desc {
+  color: var(--sumi-suave);
+  text-align: center;
+  font-size: 0.95rem;
+}
+.opcion:nth-child(2) .opcion-desc {
+  color: var(--papel-2);
+  opacity: 0.8;
+}
+
+@media (max-width: 480px) {
+  .opciones {
+    gap: 0.8rem;
+  }
+  .opcion {
+    padding: 0.8rem;
+    border-radius: 16px;
+  }
+  .opcion-desc {
+    font-size: 0.8rem;
+  }
+}

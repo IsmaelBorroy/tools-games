@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tutti frutti · Tools &amp; Games</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍉</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../visual/global.css">
+  <link rel="stylesheet" href="../visual/tutifruti.css">
+</head>
+<body>
+  <main class="contenedor" id="contenido">
+    <a class="volver" href="page_lista.html?tipo=juegos">← Juegos</a>
+    <header class="cabecera">
+      <h1 class="titulo">Tutti frutti</h1>
+      <p class="subtitulo">Una letra, muchas categorías, poco tiempo.</p>
+    </header>
+
+    <!-- ===== Configuración ===== -->
+    <section id="pantallaConfig">
+      <div class="tarjeta">
+        <h2>👥 Jugadores <span class="ayuda">(opcional)</span></h2>
+        <div class="campo-linea">
+          <input type="text" id="inJugador" placeholder="Nombre del jugador" maxlength="20" aria-label="Nombre del jugador">
+          <button class="btn" id="btnAgregar" type="button">Agregar</button>
+        </div>
+        <ul class="lista-chips" id="listaJugadores"></ul>
+        <p class="ayuda">Si no agregas jugadores, no se mostrará el registro de puntos.</p>
+      </div>
+
+      <div class="tarjeta">
+        <h2>📋 Categorías</h2>
+        <label class="campo-linea">
+          Cantidad de categorías
+          <input type="range" id="cantCategorias" min="3" max="15" value="7">
+          <strong id="valorCategorias">7</strong>
+        </label>
+        <label class="opcion-check">
+          <input type="checkbox" id="chkAleatorias">
+          Elegir categorías al azar
+        </label>
+      </div>
+
+      <div class="tarjeta">
+        <h2>⏱️ Tiempo límite</h2>
+        <label class="campo-linea">
+          Segundos por ronda
+          <input type="number" id="segundos" min="0" max="600" step="10" value="90">
+        </label>
+        <p class="ayuda">0 = sin límite (se termina con “¡Basta!”).</p>
+      </div>
+
+      <div class="centrado">
+        <button class="btn btn-grande" id="btnComenzar">Comenzar partida</button>
+      </div>
+    </section>
+
+    <!-- ===== Partida ===== -->
+    <section id="pantallaJuego" class="oculto">
+      <div class="tarjeta centrado">
+        <p class="ronda" id="ronda">Ronda 1</p>
+        <div class="letra" id="letra">?</div>
+        <div class="barra-tiempo oculto" id="barra"><span id="barraRelleno"></span></div>
+        <p class="tiempo oculto" id="tiempo"></p>
+        <div class="fila-botones">
+          <button class="btn btn-grande" id="btnSortear">🎲 Sortear letra</button>
+          <button class="btn btn-grande btn-sumi oculto" id="btnBasta">✋ ¡Basta!</button>
+        </div>
+      </div>
+
+      <div class="tarjeta">
+        <h2>📋 Categorías de la partida</h2>
+        <ol class="categorias" id="listaCategorias"></ol>
+      </div>
+
+      <div class="tarjeta oculto" id="seccionPuntos">
+        <h2>✏️ Puntos de la ronda</h2>
+        <p class="ayuda">Habitual: 10 por respuesta única, 5 si se repite, 0 si está vacía.</p>
+        <form id="formPuntos">
+          <div class="puntos-ronda" id="puntosRonda"></div>
+          <div class="centrado">
+            <button class="btn" type="submit" id="btnGuardarRonda" disabled>Guardar ronda</button>
+          </div>
+        </form>
+        <hr class="separador">
+        <h2>🏆 Tabla de puntos</h2>
+        <div class="tabla-scroll"><table class="tabla" id="tablaPuntos"></table></div>
+      </div>
+
+      <div class="fila-botones">
+        <button class="btn btn-secundario" id="btnTerminar">⚙️ Nueva partida</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <span class="firma">Ismael Borroy</span> · <span data-anio></span>
+  </footer>
+
+  <script src="../behaviour/common.js"></script>
+  <script src="../behaviour/tutifruti.js"></script>
+</body>
+</html>

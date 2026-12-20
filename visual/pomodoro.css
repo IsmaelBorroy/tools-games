@@ -1,0 +1,121 @@
+/* pomodoro.css */
+.reloj {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.reloj-circulo {
+  position: relative;
+  width: min(340px, 85vw);
+  aspect-ratio: 1 / 1;
+}
+
+.reloj-anillo {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+.anillo-fondo,
+.anillo-progreso {
+  fill: none;
+  stroke-width: 7;
+}
+.anillo-fondo {
+  stroke: var(--rojo-suave);
+}
+.anillo-progreso {
+  stroke: var(--rojo);
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.5s linear, stroke 0.4s;
+}
+.descanso .anillo-progreso {
+  stroke: var(--dorado);
+}
+
+.reloj-contenido {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.reloj-fase {
+  font-family: var(--fuente-titulo);
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--rojo-oscuro);
+  line-height: 1;
+}
+.descanso .reloj-fase {
+  color: var(--sumi);
+}
+
+.reloj-tiempo {
+  font-size: clamp(3.8rem, 15vw, 5.5rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+  line-height: 1.1;
+}
+
+.reloj-ciclos {
+  font-size: 0.85rem;
+  color: var(--sumi-suave);
+}
+
+.presets {
+  margin-bottom: 2rem;
+}
+.preset.btn-activo {
+  border-color: var(--rojo-oscuro);
+}
+
+.personalizado {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 1rem;
+}
+.personalizado .campo {
+  margin-bottom: 0;
+}
+.personalizado input {
+  width: 8rem;
+}
+.personalizado + .opcion-check {
+  margin-top: 1rem;
+}
+
+.musica-controles {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+}
+.musica-estado {
+  font-weight: 600;
+  color: var(--sumi-suave);
+  text-align: center;
+}
+.volumen input {
+  width: 200px;
+}
+
+/* El reproductor existe pero fuera de la vista */
+.yt-oculto {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  width: 200px;
+  height: 200px;
+  overflow: hidden;
+}

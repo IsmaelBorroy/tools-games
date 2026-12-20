@@ -1,0 +1,186 @@
+/* impostor.css */
+.modos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+.modo {
+  cursor: pointer;
+}
+.modo input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.modo span {
+  display: block;
+  text-align: center;
+  padding: 0.8rem;
+  border: 2px solid var(--borde);
+  border-radius: var(--radio-sm);
+  background: var(--blanco);
+  transition: all 0.2s;
+}
+.modo input:checked + span {
+  border-color: var(--sumi);
+  background: var(--sumi);
+  color: var(--papel);
+}
+.modo input:focus-visible + span {
+  outline: 2px solid var(--dorado);
+}
+
+#cantImpostores {
+  width: 5rem;
+}
+
+/* Reparto */
+.reparto {
+  text-align: center;
+  padding: 2.5rem 1.5rem;
+}
+.reparto-progreso {
+  color: var(--sumi-suave);
+  font-size: 0.9rem;
+  margin-top: 0;
+}
+.reparto-nombre {
+  font-family: var(--fuente-titulo);
+  font-size: clamp(2rem, 7vw, 2.8rem);
+  font-weight: 800;
+  color: var(--rojo-oscuro);
+  margin: 0.2rem 0 1.5rem;
+  line-height: 1.2;
+}
+
+.carta-zona {
+  min-height: 190px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.2rem;
+}
+.carta-tapada {
+  width: min(360px, 100%);
+  min-height: 170px;
+  display: grid;
+  place-items: center;
+  font-size: 4rem;
+  color: var(--rojo);
+  border: 3px dashed var(--borde);
+  border-radius: var(--radio);
+  background: var(--papel-2);
+}
+
+/* Botón de mantener: sin selección de texto ni menú contextual en móviles */
+.btn-mantener {
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  touch-action: none;
+  margin-bottom: 0.4rem;
+}
+.btn-mantener.presionado {
+  background: var(--rojo-oscuro);
+  transform: scale(0.97);
+}
+#btnSiguiente {
+  margin-top: 1.2rem;
+}
+
+.carta-rol {
+  width: min(360px, 100%);
+  margin: 0 auto;
+  user-select: none;
+  -webkit-user-select: none;
+  max-width: 360px;
+  padding: 2rem 1.2rem;
+  border-radius: var(--radio);
+  background: var(--dorado-suave);
+  animation: girar-carta 0.15s ease-out;
+}
+.carta-rol.impostor {
+  background: var(--sumi);
+  color: var(--papel);
+}
+.carta-rol .rol {
+  display: block;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-weight: 700;
+}
+.carta-rol .palabra {
+  display: block;
+  font-size: clamp(2rem, 8vw, 2.8rem);
+  font-weight: 700;
+  margin: 0.5rem 0;
+}
+.carta-rol .pista {
+  display: block;
+  color: var(--borde);
+}
+@keyframes girar-carta {
+  from {
+    transform: rotateY(90deg);
+  }
+  to {
+    transform: rotateY(0);
+  }
+}
+
+/* Partida */
+.orden {
+  display: inline-block;
+  text-align: left;
+  margin: 0 auto 1rem;
+  padding-left: 1.5rem;
+}
+.orden li {
+  padding: 0.15rem 0;
+}
+.palabra-revelada {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: var(--rojo-oscuro);
+  margin: 0.2rem 0 1rem;
+}
+
+/* Votación */
+.intentos {
+  font-size: 1.2rem;
+  margin: 0 0 1rem;
+}
+.votos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+.voto:disabled {
+  opacity: 1;
+  cursor: default;
+}
+.voto-acierto {
+  background: var(--sumi);
+  color: var(--papel);
+}
+.voto-fallo {
+  background: var(--papel-2);
+  color: var(--sumi-suave);
+  text-decoration: line-through;
+  box-shadow: none;
+}
+.voto-mensaje {
+  min-height: 1.5rem;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+.voto-mensaje.acierto {
+  color: var(--sumi);
+}
+.voto-mensaje.fallo {
+  color: var(--rojo-oscuro);
+}

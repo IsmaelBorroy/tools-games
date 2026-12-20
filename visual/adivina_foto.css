@@ -1,0 +1,131 @@
+/* adivina_foto.css */
+.tematicas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 0.8rem;
+}
+.tematica {
+  cursor: pointer;
+}
+.tematica input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.tematica span {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 1rem 0.5rem;
+  border: 2px solid var(--borde);
+  border-radius: var(--radio);
+  background: var(--blanco);
+  font-weight: 700;
+  transition: all 0.2s;
+}
+.tematica span b {
+  font-size: 2.4rem;
+  font-weight: 400;
+}
+.tematica input:checked + span {
+  border-color: var(--sumi);
+  background: var(--sumi);
+  color: var(--papel);
+  transform: translateY(-3px);
+}
+.tematica input:focus-visible + span {
+  outline: 2px solid var(--dorado);
+}
+#segundos {
+  width: 6rem;
+}
+
+.marcador {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  padding: 0 0.5rem;
+}
+#tematicaActual {
+  font-weight: 700;
+  color: var(--rojo-oscuro);
+}
+
+.foto {
+  position: relative;
+  width: min(520px, 100%);
+  aspect-ratio: 4 / 3;
+  margin: 0 auto 1rem;
+  border-radius: 24px;
+  overflow: hidden;
+  background: var(--blanco);
+  border: 3px solid var(--borde);
+  box-shadow: var(--sombra);
+}
+
+.foto-cortina,
+.foto-contenido {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1rem;
+}
+.foto-cortina {
+  background: var(--sumi);
+  color: var(--papel);
+}
+.foto-cortina span {
+  font-size: 4rem;
+}
+
+.foto-contenido img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.foto-emoji {
+  font-size: clamp(6rem, 25vw, 10rem);
+  line-height: 1.1;
+}
+.foto-nombre {
+  font-family: var(--fuente-titulo);
+  font-size: clamp(1.5rem, 5vw, 2.1rem);
+  font-weight: 800;
+  color: var(--rojo-oscuro);
+  line-height: 1.2;
+}
+.foto-contenido img:not(.oculto) ~ .foto-nombre {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 0.3rem;
+  background: rgba(246, 240, 230, 0.92);
+}
+
+#barra {
+  max-width: 520px;
+  margin: 0 auto 0.3rem;
+}
+.tiempo {
+  text-align: center;
+  font-weight: 700;
+  font-size: 1.4rem;
+  margin: 0 0 1rem;
+  font-variant-numeric: tabular-nums;
+}
+.tiempo.urgente {
+  color: var(--rojo-oscuro);
+}
+.mt {
+  margin-top: 1rem;
+}

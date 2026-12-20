@@ -1,0 +1,329 @@
+{
+  "_comentario": "Las pistas deben ser asociaciones indirectas que encajen con varias palabras de la categoría (p. ej. Escoba → Rincón), nunca definiciones o usos directos (Escoba → Barrer).",
+  "categorias": [
+    {
+      "nombre": "Animales",
+      "icono": "🐾",
+      "palabras": [
+        {
+          "palabra": "Perro",
+          "pista": "Cola"
+        },
+        {
+          "palabra": "Gato",
+          "pista": "Siesta"
+        },
+        {
+          "palabra": "Elefante",
+          "pista": "Gris"
+        },
+        {
+          "palabra": "Jirafa",
+          "pista": "Manchas"
+        },
+        {
+          "palabra": "Pingüino",
+          "pista": "Fila"
+        },
+        {
+          "palabra": "Delfín",
+          "pista": "Inteligente"
+        },
+        {
+          "palabra": "León",
+          "pista": "Sabana"
+        },
+        {
+          "palabra": "Tortuga",
+          "pista": "Abuela"
+        },
+        {
+          "palabra": "Abeja",
+          "pista": "Reina"
+        },
+        {
+          "palabra": "Caballo",
+          "pista": "Carrera"
+        },
+        {
+          "palabra": "Búho",
+          "pista": "Vigilante"
+        },
+        {
+          "palabra": "Canguro",
+          "pista": "Australia"
+        }
+      ]
+    },
+    {
+      "nombre": "Comidas",
+      "icono": "🍕",
+      "palabras": [
+        {
+          "palabra": "Pizza",
+          "pista": "Porción"
+        },
+        {
+          "palabra": "Empanada",
+          "pista": "Docena"
+        },
+        {
+          "palabra": "Sushi",
+          "pista": "Crudo"
+        },
+        {
+          "palabra": "Hamburguesa",
+          "pista": "Combo"
+        },
+        {
+          "palabra": "Helado",
+          "pista": "Verano"
+        },
+        {
+          "palabra": "Asado",
+          "pista": "Domingo"
+        },
+        {
+          "palabra": "Milanesa",
+          "pista": "Puré"
+        },
+        {
+          "palabra": "Paella",
+          "pista": "Amarillo"
+        },
+        {
+          "palabra": "Tacos",
+          "pista": "Picante"
+        },
+        {
+          "palabra": "Chocolate",
+          "pista": "Pascua"
+        },
+        {
+          "palabra": "Ensalada",
+          "pista": "Dieta"
+        },
+        {
+          "palabra": "Panqueque",
+          "pista": "Vuelta"
+        }
+      ]
+    },
+    {
+      "nombre": "Lugares",
+      "icono": "🗺️",
+      "palabras": [
+        {
+          "palabra": "Playa",
+          "pista": "Vacaciones"
+        },
+        {
+          "palabra": "Hospital",
+          "pista": "Espera"
+        },
+        {
+          "palabra": "Escuela",
+          "pista": "Campana"
+        },
+        {
+          "palabra": "Aeropuerto",
+          "pista": "Demora"
+        },
+        {
+          "palabra": "Cine",
+          "pista": "Oscuridad"
+        },
+        {
+          "palabra": "Supermercado",
+          "pista": "Ofertas"
+        },
+        {
+          "palabra": "Biblioteca",
+          "pista": "Préstamo"
+        },
+        {
+          "palabra": "Gimnasio",
+          "pista": "Lunes"
+        },
+        {
+          "palabra": "Montaña",
+          "pista": "Frío"
+        },
+        {
+          "palabra": "Zoológico",
+          "pista": "Excursión"
+        },
+        {
+          "palabra": "Museo",
+          "pista": "Guía"
+        },
+        {
+          "palabra": "Estadio",
+          "pista": "Gritos"
+        }
+      ]
+    },
+    {
+      "nombre": "Objetos",
+      "icono": "🧸",
+      "palabras": [
+        {
+          "palabra": "Paraguas",
+          "pista": "Olvido"
+        },
+        {
+          "palabra": "Reloj",
+          "pista": "Muñeca"
+        },
+        {
+          "palabra": "Espejo",
+          "pista": "Baño"
+        },
+        {
+          "palabra": "Tijera",
+          "pista": "Papel"
+        },
+        {
+          "palabra": "Almohada",
+          "pista": "Plumas"
+        },
+        {
+          "palabra": "Llave",
+          "pista": "Bolsillo"
+        },
+        {
+          "palabra": "Guitarra",
+          "pista": "Fogón"
+        },
+        {
+          "palabra": "Mochila",
+          "pista": "Peso"
+        },
+        {
+          "palabra": "Lámpara",
+          "pista": "Enchufe"
+        },
+        {
+          "palabra": "Celular",
+          "pista": "Batería"
+        },
+        {
+          "palabra": "Escoba",
+          "pista": "Rincón"
+        },
+        {
+          "palabra": "Vela",
+          "pista": "Cumpleaños"
+        }
+      ]
+    },
+    {
+      "nombre": "Profesiones",
+      "icono": "👩‍⚕️",
+      "palabras": [
+        {
+          "palabra": "Médico",
+          "pista": "Guardia"
+        },
+        {
+          "palabra": "Bombero",
+          "pista": "Sirena"
+        },
+        {
+          "palabra": "Profesor",
+          "pista": "Examen"
+        },
+        {
+          "palabra": "Cocinero",
+          "pista": "Gorro"
+        },
+        {
+          "palabra": "Piloto",
+          "pista": "Altura"
+        },
+        {
+          "palabra": "Astronauta",
+          "pista": "Traje"
+        },
+        {
+          "palabra": "Peluquero",
+          "pista": "Chisme"
+        },
+        {
+          "palabra": "Policía",
+          "pista": "Esquina"
+        },
+        {
+          "palabra": "Pintor",
+          "pista": "Escalera"
+        },
+        {
+          "palabra": "Jardinero",
+          "pista": "Primavera"
+        },
+        {
+          "palabra": "Dentista",
+          "pista": "Miedo"
+        },
+        {
+          "palabra": "Veterinario",
+          "pista": "Vacuna"
+        }
+      ]
+    },
+    {
+      "nombre": "Deportes",
+      "icono": "⚽",
+      "palabras": [
+        {
+          "palabra": "Fútbol",
+          "pista": "Barrio"
+        },
+        {
+          "palabra": "Tenis",
+          "pista": "Blanco"
+        },
+        {
+          "palabra": "Natación",
+          "pista": "Verano"
+        },
+        {
+          "palabra": "Básquet",
+          "pista": "Altos"
+        },
+        {
+          "palabra": "Ciclismo",
+          "pista": "Casco"
+        },
+        {
+          "palabra": "Boxeo",
+          "pista": "Campana"
+        },
+        {
+          "palabra": "Golf",
+          "pista": "Silencio"
+        },
+        {
+          "palabra": "Esquí",
+          "pista": "Invierno"
+        },
+        {
+          "palabra": "Vóley",
+          "pista": "Playa"
+        },
+        {
+          "palabra": "Ajedrez",
+          "pista": "Reloj"
+        },
+        {
+          "palabra": "Surf",
+          "pista": "Tabla"
+        },
+        {
+          "palabra": "Rugby",
+          "pista": "Barro"
+        }
+      ]
+    }
+  ]
+}

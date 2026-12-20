@@ -1,0 +1,31 @@
+{
+  "letras": "ABCDEFGHIJLMNOPRSTUV",
+  "categorias": [
+    "Nombre",
+    "Apellido",
+    "País",
+    "Ciudad",
+    "Animal",
+    "Fruta o verdura",
+    "Color",
+    "Comida",
+    "Objeto",
+    "Marca",
+    "Profesión",
+    "Película o serie",
+    "Cantante o banda",
+    "Deporte",
+    "Parte del cuerpo",
+    "Cosa de la cocina",
+    "Prenda de ropa",
+    "Flor o planta",
+    "Personaje famoso",
+    "Instrumento musical",
+    "Medio de transporte",
+    "Verbo",
+    "Adjetivo",
+    "Cosa que se rompe",
+    "Insulto cariñoso"
+  ],
+  "porDefecto": ["Nombre", "Apellido", "País", "Animal", "Fruta o verdura", "Color", "Objeto"]
+}

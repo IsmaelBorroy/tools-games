@@ -1,0 +1,141 @@
+/* ruleta.css */
+.disposicion {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.zona-rueda {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.rueda {
+  position: relative;
+  width: min(420px, 88vw);
+  aspect-ratio: 1 / 1;
+}
+.rueda canvas {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  box-shadow: 0 0 0 8px var(--blanco), 0 0 0 10px var(--borde), var(--sombra);
+}
+
+.puntero {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 18px solid transparent;
+  border-right: 18px solid transparent;
+  border-top: 34px solid var(--sumi);
+  z-index: 2;
+  filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.2));
+}
+
+.centro {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 22%;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  border: 4px solid var(--borde);
+  background: var(--blanco);
+  font-size: clamp(1.5rem, 5vw, 2.2rem);
+  cursor: pointer;
+  box-shadow: var(--sombra-suave);
+  transition: transform 0.2s;
+}
+.centro:hover {
+  transform: translate(-50%, -50%) scale(1.06);
+}
+
+.ganador {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: var(--blanco);
+  border: 2px solid var(--rojo);
+  border-radius: var(--radio);
+  padding: 0.8rem 2rem;
+  box-shadow: var(--sombra);
+}
+.ganador-emoji {
+  font-size: 3.2rem;
+  line-height: 1.1;
+}
+.ganador-nombre {
+  font-family: var(--fuente-titulo);
+  font-size: 1.9rem;
+  font-weight: 800;
+  color: var(--rojo-oscuro);
+  line-height: 1.2;
+}
+
+.centrar-check {
+  justify-content: center;
+  font-weight: 400;
+}
+
+.campo-linea input.input-emoji {
+  flex: 0 0 4rem;
+  min-width: 0;
+  width: 4rem;
+  text-align: center;
+  font-size: 1.3rem;
+  padding: 0.4rem;
+}
+
+.sugeridos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem;
+  margin: 0.6rem 0 1rem;
+}
+.sugeridos button {
+  border: none;
+  background: transparent;
+  font-size: 1.3rem;
+  cursor: pointer;
+  border-radius: 8px;
+  padding: 0.15rem 0.3rem;
+}
+.sugeridos button:hover {
+  background: var(--rojo-suave);
+}
+
+.lista-opciones {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+  max-height: 340px;
+  overflow-y: auto;
+}
+.lista-opciones li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.45rem 0.4rem;
+  border-bottom: 1px dashed var(--borde);
+}
+.lista-opciones .op-emoji {
+  font-size: 1.4rem;
+}
+.lista-opciones .op-nombre {
+  flex: 1;
+  font-weight: 600;
+}
+
+@media (max-width: 800px) {
+  .disposicion {
+    grid-template-columns: 1fr;
+  }
+}

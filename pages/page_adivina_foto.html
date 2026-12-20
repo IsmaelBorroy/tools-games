@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adivina la foto · Tools &amp; Games</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🖼️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../visual/global.css">
+  <link rel="stylesheet" href="../visual/adivina_foto.css">
+</head>
+<body>
+  <main class="contenedor" id="contenido">
+    <a class="volver" href="page_lista.html?tipo=juegos">← Juegos</a>
+    <header class="cabecera">
+      <h1 class="titulo">Adivina la foto</h1>
+      <p class="subtitulo">Uno no mira la pantalla y pregunta hasta adivinar.</p>
+    </header>
+
+    <!-- ===== Elegir temática ===== -->
+    <section id="pantallaConfig">
+      <div class="tarjeta">
+        <h2>🎴 Elige una temática</h2>
+        <div class="tematicas" id="tematicas" role="radiogroup"></div>
+      </div>
+      <div class="tarjeta">
+        <h2>⏱️ Tiempo para adivinar</h2>
+        <label class="campo-linea">
+          Segundos
+          <input type="number" id="segundos" min="0" max="600" step="15" value="0">
+        </label>
+        <p class="ayuda">0 = sin límite.</p>
+      </div>
+      <div class="centrado">
+        <button class="btn btn-grande" id="btnComenzar" disabled>Comenzar</button>
+      </div>
+    </section>
+
+    <!-- ===== Juego ===== -->
+    <section id="pantallaJuego" class="oculto">
+      <div class="marcador">
+        <span>✅ <strong id="aciertos">0</strong></span>
+        <span id="tematicaActual"></span>
+        <span>⏭️ <strong id="saltadas">0</strong></span>
+      </div>
+
+      <div class="foto" id="foto">
+        <div class="foto-cortina" id="cortina">
+          <span>🙈</span>
+          <p>Quien adivina, ¡no mires!</p>
+          <button class="btn btn-grande" id="btnMostrar">Mostrar imagen</button>
+        </div>
+        <div class="foto-contenido oculto" id="contenidoFoto">
+          <img id="fotoImg" class="oculto" alt="">
+          <span class="foto-emoji" id="fotoEmoji"></span>
+          <span class="foto-nombre" id="fotoNombre"></span>
+        </div>
+      </div>
+
+      <div class="barra-tiempo oculto" id="barra"><span id="barraRelleno"></span></div>
+      <p class="tiempo oculto" id="tiempo"></p>
+
+      <div class="fila-botones">
+        <button class="btn btn-grande btn-dorado" id="btnAcierto">✅ ¡Adivinado!</button>
+        <button class="btn btn-grande btn-secundario" id="btnSaltar">⏭️ Siguiente</button>
+      </div>
+      <div class="fila-botones mt">
+        <button class="btn btn-sumi" id="btnOcultar">🙈 Ocultar</button>
+        <button class="btn btn-secundario" id="btnTemas">🎴 Cambiar temática</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <span class="firma">Ismael Borroy</span> · <span data-anio></span>
+  </footer>
+
+  <script src="../behaviour/common.js"></script>
+  <script src="../behaviour/adivina_foto.js"></script>
+</body>
+</html>

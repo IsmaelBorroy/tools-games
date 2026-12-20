@@ -1,0 +1,56 @@
+{
+  "herramientas": {
+    "titulo": "Herramientas",
+    "subtitulo": "Utilidades para la vida estudiantil y laboral",
+    "items": [
+      {
+        "nombre": "Pomodoro",
+        "icono": "🍅",
+        "imagen": "",
+        "pagina": "page_pomodoro.html",
+        "descripcion": "Temporizador de estudio y descanso con música"
+      }
+    ]
+  },
+  "juegos": {
+    "titulo": "Juegos",
+    "subtitulo": "Para jugar en familia",
+    "items": [
+      {
+        "nombre": "El impostor",
+        "icono": "🕵️",
+        "imagen": "",
+        "pagina": "page_impostor.html",
+        "descripcion": "Descubre quién no conoce la palabra"
+      },
+      {
+        "nombre": "Tutti frutti",
+        "icono": "🍉",
+        "imagen": "",
+        "pagina": "page_tutifruti.html",
+        "descripcion": "Categorías con una misma letra"
+      },
+      {
+        "nombre": "La ruleta",
+        "icono": "🎡",
+        "imagen": "",
+        "pagina": "page_ruleta.html",
+        "descripcion": "Gira y deja que decida la suerte"
+      },
+      {
+        "nombre": "Adivina la foto",
+        "icono": "🖼️",
+        "imagen": "",
+        "pagina": "page_adivina_foto.html",
+        "descripcion": "Pregunta hasta adivinar qué es"
+      },
+      {
+        "nombre": "Pasa palabra",
+        "icono": "⏱️",
+        "imagen": "",
+        "pagina": "page_pasa_palabra.html",
+        "descripcion": "Di una palabra antes de que acabe el tiempo"
+      }
+    ]
+  }
+}

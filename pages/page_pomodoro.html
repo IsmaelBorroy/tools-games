@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pomodoro · Tools &amp; Games</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍅</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../visual/global.css">
+  <link rel="stylesheet" href="../visual/pomodoro.css">
+</head>
+<body>
+  <main class="contenedor">
+    <a class="volver" href="page_lista.html?tipo=herramientas">← Herramientas</a>
+    <header class="cabecera">
+      <h1 class="titulo">Pomodoro</h1>
+    </header>
+
+    <!-- Contador central -->
+    <section class="reloj" aria-live="polite">
+      <div class="reloj-circulo" id="relojCirculo">
+        <svg class="reloj-anillo" viewBox="0 0 120 120" aria-hidden="true">
+          <circle class="anillo-fondo" cx="60" cy="60" r="54"></circle>
+          <circle class="anillo-progreso" id="anillo" cx="60" cy="60" r="54"></circle>
+        </svg>
+        <div class="reloj-contenido">
+          <span class="reloj-fase" id="fase">Estudio</span>
+          <span class="reloj-tiempo" id="tiempo">25:00</span>
+          <span class="reloj-ciclos" id="ciclos">Pomodoros completados: 0</span>
+        </div>
+      </div>
+
+      <div class="fila-botones">
+        <button class="btn btn-grande" id="btnIniciar">Iniciar</button>
+        <button class="btn btn-secundario" id="btnReiniciar">Reiniciar</button>
+        <button class="btn btn-secundario" id="btnSaltar">Saltar fase</button>
+      </div>
+    </section>
+
+    <!-- Presets -->
+    <section class="presets fila-botones" id="presets" aria-label="Presets de tiempo">
+      <button class="btn btn-secundario preset" data-estudio="25" data-descanso="5">25 / 5</button>
+      <button class="btn btn-secundario preset" data-estudio="30" data-descanso="5">30 / 5</button>
+      <button class="btn btn-secundario preset" data-estudio="45" data-descanso="15">45 / 15</button>
+      <button class="btn btn-secundario preset" data-estudio="50" data-descanso="10">50 / 10</button>
+    </section>
+
+    <!-- Tiempo personalizado -->
+    <section class="tarjeta">
+      <h2>⏳ Tiempo personalizado</h2>
+      <form class="personalizado" id="formPersonalizado">
+        <label class="campo">
+          Estudio (min)
+          <input type="number" id="minEstudio" min="1" max="180" value="25" required>
+        </label>
+        <label class="campo">
+          Descanso (min)
+          <input type="number" id="minDescanso" min="1" max="60" value="5" required>
+        </label>
+        <button class="btn" type="submit">Aplicar</button>
+      </form>
+      <label class="opcion-check">
+        <input type="checkbox" id="autoContinuar" checked>
+        Pasar automáticamente a la siguiente fase
+      </label>
+    </section>
+
+    <!-- Música -->
+    <section class="tarjeta">
+      <h2>🎵 Música de fondo</h2>
+      <form class="campo-linea" id="formMusica">
+        <input type="url" id="urlYoutube" placeholder="Pega un enlace de YouTube (video o playlist)" aria-label="Enlace de YouTube">
+        <button class="btn" type="submit">Cargar</button>
+      </form>
+      <p class="ayuda">Solo se reproduce el audio; el video permanece oculto.</p>
+
+      <div class="musica-controles oculto" id="musicaControles">
+        <span class="musica-estado" id="musicaEstado">Cargando…</span>
+        <div class="fila-botones">
+          <button class="btn btn-dorado" id="btnMusica">▶ Reproducir</button>
+          <button class="btn btn-secundario" id="btnMusicaDetener">■ Quitar</button>
+        </div>
+        <label class="campo-linea volumen">
+          🔈 <input type="range" id="volumen" min="0" max="100" value="50" aria-label="Volumen"> 🔊
+        </label>
+        <label class="opcion-check">
+          <input type="checkbox" id="pausarEnDescanso">
+          Pausar la música durante los descansos
+        </label>
+      </div>
+      <!-- Reproductor de YouTube oculto -->
+      <div class="yt-oculto" aria-hidden="true"><div id="ytPlayer"></div></div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <span class="firma">Ismael Borroy</span> · <span data-anio></span>
+  </footer>
+
+  <script src="../behaviour/common.js"></script>
+  <script src="../behaviour/pomodoro.js"></script>
+</body>
+</html>

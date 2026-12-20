@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pasa palabra · Tools &amp; Games</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⏱️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../visual/global.css">
+  <link rel="stylesheet" href="../visual/pasa_palabra.css">
+</head>
+<body>
+  <main class="contenedor" id="contenido">
+    <a class="volver" href="page_lista.html?tipo=juegos">← Juegos</a>
+    <header class="cabecera">
+      <h1 class="titulo">Pasa palabra</h1>
+      <p class="subtitulo">Di una palabra antes de que se acabe el tiempo. ¡El último en pie gana!</p>
+    </header>
+
+    <!-- ===== Configuración ===== -->
+    <section id="pantallaConfig">
+      <div class="tarjeta">
+        <h2>👥 Jugadores</h2>
+        <div class="campo-linea">
+          <input type="text" id="inJugador" placeholder="Nombre del jugador" maxlength="20" aria-label="Nombre del jugador">
+          <button class="btn" id="btnAgregar" type="button">Agregar</button>
+        </div>
+        <ul class="lista-chips" id="listaJugadores"></ul>
+        <p class="ayuda" id="ayudaJugadores">Se necesitan al menos 2 jugadores.</p>
+      </div>
+
+      <div class="tarjeta">
+        <h2>📚 Categoría</h2>
+        <label class="campo">
+          Temática de la partida
+          <select id="selCategoria"></select>
+        </label>
+      </div>
+
+      <div class="tarjeta">
+        <h2>⏱️ Turnos</h2>
+        <label class="campo-linea">
+          Segundos por turno
+          <input type="number" id="segundos" min="3" max="60" value="10">
+        </label>
+        <label class="opcion-check">
+          <input type="checkbox" id="chkCambiarLetra">
+          Sortear una letra nueva en cada turno
+        </label>
+        <label class="opcion-check">
+          <input type="checkbox" id="chkAcelerar" checked>
+          Restar 1 segundo cada vuelta completa (mínimo 3)
+        </label>
+      </div>
+
+      <div class="centrado">
+        <button class="btn btn-grande" id="btnComenzar" disabled>Comenzar partida</button>
+      </div>
+    </section>
+
+    <!-- ===== Partida ===== -->
+    <section id="pantallaJuego" class="oculto">
+      <div class="tarjeta centrado">
+        <p class="categoria-actual" id="categoriaActual"></p>
+
+        <div class="letra-caja">
+          <span class="letra-etiqueta" id="letraEtiqueta">Letra</span>
+          <span class="letra" id="letra">?</span>
+          <span class="palabra-azar" id="palabraAzar"></span>
+        </div>
+        <div class="fila-botones">
+          <button class="btn btn-secundario" id="btnSortearLetra">🔤 Sortear letra</button>
+          <button class="btn btn-secundario" id="btnPalabraAzar">🎲 Palabra al azar</button>
+        </div>
+
+        <hr class="separador">
+
+        <p class="turno-de">Turno de</p>
+        <p class="jugador-actual" id="jugadorActual"></p>
+        <div class="crono" id="crono">
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <circle class="crono-fondo" cx="60" cy="60" r="52"></circle>
+            <circle class="crono-arco" id="cronoArco" cx="60" cy="60" r="52"></circle>
+          </svg>
+          <span class="crono-num" id="cronoNum">10</span>
+        </div>
+
+        <div class="fila-botones">
+          <button class="btn btn-grande" id="btnIniciarTurno">▶ Empezar</button>
+          <button class="btn btn-grande btn-dorado oculto" id="btnCorrecto">✔ Dijo la palabra</button>
+          <button class="btn btn-grande btn-sumi oculto" id="btnFallo">✖ Falló</button>
+        </div>
+      </div>
+
+      <div class="tarjeta">
+        <h2>👥 Jugadores</h2>
+        <ul class="estado-jugadores" id="estadoJugadores"></ul>
+      </div>
+
+      <div class="fila-botones">
+        <button class="btn btn-secundario" id="btnSalir">⚙️ Nueva partida</button>
+      </div>
+    </section>
+
+    <!-- ===== Ganador ===== -->
+    <section id="pantallaGanador" class="oculto">
+      <div class="tarjeta centrado ganador aparecer">
+        <span class="trofeo">🏆</span>
+        <p>¡Ganó!</p>
+        <p class="jugador-actual" id="nombreGanador"></p>
+        <div class="fila-botones">
+          <button class="btn btn-grande" id="btnRevancha">🔁 Revancha</button>
+          <button class="btn btn-secundario" id="btnConfigurar">⚙️ Configurar</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <span class="firma">Ismael Borroy</span> · <span data-anio></span>
+  </footer>
+
+  <script src="../behaviour/common.js"></script>
+  <script src="../behaviour/pasa_palabra.js"></script>
+</body>
+</html>

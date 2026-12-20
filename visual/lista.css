@@ -1,0 +1,64 @@
+/* lista.css — Cuadrícula de herramientas / juegos */
+.cuadricula {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1.2rem;
+}
+
+.boton-cuadro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  aspect-ratio: 1 / 1;
+  padding: 1rem;
+  text-align: center;
+  text-decoration: none;
+  color: var(--sumi);
+  background: var(--blanco);
+  border: 2px solid var(--sumi);
+  border-radius: 18px;
+  box-shadow: var(--sombra-suave);
+  transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+  animation-fill-mode: both;
+}
+.boton-cuadro:hover,
+.boton-cuadro:focus-visible {
+  transform: translateY(-5px) rotate(-1deg);
+  border-color: var(--rojo);
+  box-shadow: var(--sombra);
+  outline: none;
+}
+
+.boton-cuadro-icono {
+  font-size: 3.4rem;
+  line-height: 1;
+}
+.boton-cuadro-img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+}
+.boton-cuadro-nombre {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--rojo-oscuro);
+}
+.boton-cuadro-desc {
+  font-size: 0.82rem;
+  color: var(--sumi-suave);
+}
+
+@media (max-width: 480px) {
+  .cuadricula {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.8rem;
+  }
+  .boton-cuadro-icono {
+    font-size: 2.6rem;
+  }
+  .boton-cuadro-desc {
+    display: none;
+  }
+}

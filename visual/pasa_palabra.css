@@ -1,0 +1,141 @@
+/* pasa_palabra.css */
+#segundos {
+  width: 5rem;
+}
+
+.categoria-actual {
+  margin: 0 0 0.6rem;
+  font-weight: 700;
+  color: var(--sumi-suave);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.letra-caja {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.letra-etiqueta {
+  font-size: 0.85rem;
+  color: var(--sumi-suave);
+}
+.letra {
+  font-size: 5rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--rojo-oscuro);
+}
+.letra.salto {
+  animation: salto 0.35s ease-out;
+}
+@keyframes salto {
+  0% {
+    transform: scale(0.6);
+    opacity: 0.3;
+  }
+  70% {
+    transform: scale(1.15);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+.palabra-azar {
+  min-height: 1.5rem;
+  color: var(--sumi-suave);
+  font-weight: 600;
+}
+
+.turno-de {
+  margin: 0;
+  color: var(--sumi-suave);
+}
+.jugador-actual {
+  font-family: var(--fuente-titulo);
+  font-size: clamp(1.9rem, 6vw, 2.6rem);
+  font-weight: 800;
+  color: var(--rojo-oscuro);
+  margin: 0 0 0.5rem;
+  line-height: 1.2;
+}
+
+.crono {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  margin: 0 auto 1.2rem;
+}
+.crono svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+.crono-fondo,
+.crono-arco {
+  fill: none;
+  stroke-width: 9;
+}
+.crono-fondo {
+  stroke: var(--rojo-suave);
+}
+.crono-arco {
+  stroke: var(--dorado);
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.1s linear, stroke 0.3s;
+}
+.crono.urgente .crono-arco {
+  stroke: var(--rojo-oscuro);
+}
+.crono-num {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 3rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.crono.urgente .crono-num {
+  color: var(--rojo-oscuro);
+  animation: latido 0.5s infinite alternate;
+}
+@keyframes latido {
+  to {
+    transform: scale(1.08);
+  }
+}
+
+.estado-jugadores {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.estado-jugadores li {
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  background: var(--dorado-suave);
+  font-weight: 600;
+}
+.estado-jugadores li.actual {
+  background: var(--rojo);
+  color: var(--blanco);
+}
+.estado-jugadores li.eliminado {
+  background: var(--papel-2);
+  color: var(--sumi-suave);
+  text-decoration: line-through;
+}
+
+.ganador {
+  padding: 2.5rem 1rem;
+}
+.trofeo {
+  font-size: 5rem;
+}

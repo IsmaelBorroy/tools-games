@@ -1,0 +1,2 @@
+# Introducción
+Esta carpeta contiene exclusivamente los archivos JS que contedrán la implementación técnica de cada una de las páginas de un sitio web estático, alojadas en la carpeta "pages". En este caso, un mismo JS se puede utilizar para diferentes páginas, si su utilidad lo requiere. En caso contrario, se creara uno independiente para cada html.

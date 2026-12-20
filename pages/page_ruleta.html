@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La ruleta · Tools &amp; Games</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎡</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../visual/global.css">
+  <link rel="stylesheet" href="../visual/ruleta.css">
+</head>
+<body>
+  <main class="contenedor" id="contenido">
+    <a class="volver" href="page_lista.html?tipo=juegos">← Juegos</a>
+    <header class="cabecera">
+      <h1 class="titulo">La ruleta</h1>
+    </header>
+
+    <div class="disposicion">
+      <!-- Rueda -->
+      <section class="zona-rueda">
+        <div class="rueda">
+          <div class="puntero" aria-hidden="true"></div>
+          <canvas id="lienzo" width="600" height="600" aria-label="Ruleta"></canvas>
+          <button class="centro" id="btnCentro" aria-label="Girar">🎏</button>
+        </div>
+
+        <div class="ganador oculto aparecer" id="ganador" aria-live="polite">
+          <span class="ganador-emoji" id="ganadorEmoji"></span>
+          <span class="ganador-nombre" id="ganadorNombre"></span>
+        </div>
+
+        <div class="fila-botones">
+          <button class="btn btn-grande" id="btnGirar">Girar</button>
+          <button class="btn btn-grande btn-dorado" id="btnRepetir" disabled>🔁 Repetir sorteo</button>
+        </div>
+        <label class="opcion-check centrar-check">
+          <input type="checkbox" id="chkQuitar">
+          Quitar al ganador antes de repetir
+        </label>
+      </section>
+
+      <!-- Lista editable -->
+      <section class="tarjeta zona-lista">
+        <h2>✏️ Opciones</h2>
+        <form class="campo-linea" id="formAgregar">
+          <input type="text" id="inEmoji" class="input-emoji" maxlength="8" placeholder="🙂" aria-label="Emoji">
+          <input type="text" id="inNombre" maxlength="24" placeholder="Palabra o nombre" aria-label="Palabra o nombre" required>
+          <button class="btn" type="submit">+</button>
+        </form>
+        <div class="sugeridos" id="sugeridos" aria-label="Emojis sugeridos"></div>
+        <ul class="lista-opciones" id="listaOpciones"></ul>
+        <div class="fila-botones">
+          <button class="btn btn-secundario" id="btnMezclar" type="button">🔀 Mezclar</button>
+          <button class="btn btn-secundario" id="btnVaciar" type="button">🗑️ Vaciar</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <span class="firma">Ismael Borroy</span> · <span data-anio></span>
+  </footer>
+
+  <script src="../behaviour/common.js"></script>
+  <script src="../behaviour/ruleta.js"></script>
+</body>
+</html>

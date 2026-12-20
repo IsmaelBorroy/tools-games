@@ -1,0 +1,396 @@
+/* =========================================================
+   global.css — Estilos compartidos
+   Identidad "Sanke": koi Taishō Sanke → papel, bermellón y tinta sumi
+   ========================================================= */
+:root {
+  /* Papel (fondos) */
+  --papel: #f6f0e6;
+  --papel-2: #efe6d8;
+  --blanco: #fffdf9;
+  --borde: #e2d5c2;
+
+  /* Bermellón (acción, acentos) */
+  --rojo: #c62d24;
+  --rojo-oscuro: #9b1c17;
+  --rojo-claro: #e0574b;
+  --rojo-suave: #f6dcd6;
+
+  /* Tinta sumi (texto, contraste) */
+  --sumi: #1b1918;
+  --sumi-2: #2e2a27;
+  --sumi-suave: #5e5752;
+
+  /* Dorado (acento secundario) */
+  --dorado: #b48a4a;
+  --dorado-suave: #efe3cc;
+
+  --radio: 14px;
+  --radio-sm: 8px;
+  --sombra: 0 10px 28px rgba(27, 25, 24, 0.16);
+  --sombra-suave: 0 2px 10px rgba(27, 25, 24, 0.08);
+
+  --fuente-titulo: "Shippori Mincho", "Yu Mincho", Georgia, serif;
+  --fuente-texto: "Zen Kaku Gothic New", "Segoe UI", system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: var(--fuente-texto);
+  color: var(--sumi);
+  background-color: var(--papel);
+  /* Patrón seigaiha (olas japonesas) en tinta muy tenue */
+  background-image: radial-gradient(
+    circle at 50% 100%,
+    transparent 36%,
+    rgba(27, 25, 24, 0.035) 37%,
+    rgba(27, 25, 24, 0.035) 44%,
+    transparent 45%,
+    transparent 56%,
+    rgba(198, 45, 36, 0.04) 57%,
+    rgba(198, 45, 36, 0.04) 64%,
+    transparent 65%
+  );
+  background-size: 64px 32px;
+  border-top: 6px solid var(--rojo);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--fuente-titulo);
+}
+
+/* ---------- Estructura ---------- */
+.contenedor {
+  width: min(960px, 100% - 2rem);
+  margin: 0 auto;
+  padding: 1.5rem 0 3rem;
+  flex: 1;
+}
+
+.cabecera {
+  text-align: center;
+  margin: 1rem 0 2.2rem;
+}
+
+.titulo {
+  font-family: var(--fuente-titulo);
+  font-weight: 800;
+  font-size: clamp(2.2rem, 6vw, 3.6rem);
+  color: var(--sumi);
+  margin: 0;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+}
+/* Pincelada bermellón bajo el título */
+.titulo::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 5px;
+  margin: 0.7rem auto 0;
+  background: var(--rojo);
+  border-radius: 3px;
+}
+
+.subtitulo {
+  margin: 0.8rem 0 0;
+  color: var(--sumi-suave);
+  letter-spacing: 0.04em;
+}
+
+.volver {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--sumi);
+  text-decoration: none;
+  font-weight: 700;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  transition: background 0.2s, color 0.2s;
+}
+.volver:hover {
+  background: var(--sumi);
+  color: var(--papel);
+}
+
+.pie {
+  text-align: center;
+  padding: 1.3rem;
+  color: var(--papel-2);
+  font-size: 0.9rem;
+  background: var(--sumi);
+  border-top: 4px solid var(--rojo);
+}
+.pie .firma {
+  font-family: var(--fuente-titulo);
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: var(--rojo-claro);
+  letter-spacing: 0.05em;
+}
+
+/* ---------- Tarjetas ---------- */
+.tarjeta {
+  background: var(--blanco);
+  border: 1px solid var(--borde);
+  border-top: 4px solid var(--sumi);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra-suave);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.tarjeta h2 {
+  margin-top: 0;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--sumi);
+}
+
+/* ---------- Botones ---------- */
+.btn {
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  padding: 0.65rem 1.4rem;
+  cursor: pointer;
+  background: var(--rojo);
+  color: var(--blanco);
+  box-shadow: var(--sombra-suave);
+  transition: transform 0.15s, background 0.2s, color 0.2s, box-shadow 0.2s;
+}
+.btn:hover {
+  background: var(--rojo-oscuro);
+  box-shadow: var(--sombra);
+}
+.btn:active {
+  transform: scale(0.97);
+}
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+}
+.btn-secundario {
+  background: transparent;
+  color: var(--sumi);
+  border-color: var(--sumi);
+  box-shadow: none;
+}
+.btn-secundario:hover {
+  background: var(--sumi);
+  color: var(--papel);
+}
+.btn-dorado {
+  background: var(--dorado);
+}
+.btn-dorado:hover {
+  background: #96713a;
+}
+.btn-sumi {
+  background: var(--sumi);
+}
+.btn-sumi:hover {
+  background: var(--sumi-2);
+}
+.btn-grande {
+  font-size: 1.15rem;
+  padding: 0.85rem 2rem;
+}
+.btn-activo,
+.btn-secundario.btn-activo {
+  background: var(--sumi);
+  color: var(--papel);
+  border-color: var(--sumi);
+}
+
+.fila-botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  justify-content: center;
+}
+
+/* ---------- Formularios ---------- */
+label {
+  font-weight: 500;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="url"],
+select,
+textarea {
+  font-family: inherit;
+  font-size: 1rem;
+  color: var(--sumi);
+  background: var(--blanco);
+  border: 2px solid var(--borde);
+  border-radius: var(--radio-sm);
+  padding: 0.6rem 0.8rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--rojo);
+}
+textarea {
+  width: 100%;
+  resize: vertical;
+  min-height: 6rem;
+}
+
+input[type="range"],
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: var(--rojo);
+}
+input[type="checkbox"],
+input[type="radio"] {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 1rem;
+}
+
+.campo-linea {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.campo-linea input[type="text"] {
+  flex: 1;
+  min-width: 160px;
+}
+
+.opcion-check {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+  cursor: pointer;
+  margin-bottom: 0.5rem;
+}
+
+.ayuda {
+  font-size: 0.85rem;
+  color: var(--sumi-suave);
+  font-weight: 400;
+}
+
+/* ---------- Chips (listas de jugadores) ---------- */
+.lista-chips {
+  list-style: none;
+  padding: 0;
+  margin: 0.8rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--sumi);
+  color: var(--papel);
+  border-radius: 999px;
+  padding: 0.3rem 0.4rem 0.3rem 0.9rem;
+  font-weight: 700;
+}
+.chip-quitar {
+  border: none;
+  background: var(--rojo);
+  color: var(--blanco);
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.1rem;
+  line-height: 1;
+}
+.chip-quitar:hover {
+  background: var(--rojo-claro);
+}
+
+/* ---------- Utilidades ---------- */
+.oculto {
+  display: none !important;
+}
+.centrado {
+  text-align: center;
+}
+.aviso {
+  background: var(--rojo-suave);
+  border-left: 4px solid var(--rojo);
+  border-radius: var(--radio-sm);
+  padding: 0.9rem 1rem;
+  margin-bottom: 1.5rem;
+}
+.separador {
+  border: none;
+  border-top: 1px dashed var(--borde);
+  margin: 1.5rem 0;
+}
+
+/* Animación suave de aparición */
+.aparecer {
+  animation: aparecer 0.35s ease-out;
+}
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Barra de tiempo reutilizable */
+.barra-tiempo {
+  height: 10px;
+  background: var(--papel-2);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.barra-tiempo > span {
+  display: block;
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(90deg, var(--sumi), var(--rojo));
+  transition: width 0.25s linear;
+}
+
+@media (max-width: 600px) {
+  .tarjeta {
+    padding: 1.1rem;
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "_comentario": "Cada elemento puede tener 'imagen' con un enlace (URL) a la imagen. Si está vacía o el enlace falla, se muestra el emoji.",
+  "tematicas": [
+    {
+      "nombre": "Animales",
+      "icono": "🐾",
+      "elementos": [
+        { "nombre": "Jirafa", "emoji": "🦒", "imagen": "" },
+        { "nombre": "Elefante", "emoji": "🐘", "imagen": "" },
+        { "nombre": "Pulpo", "emoji": "🐙", "imagen": "" },
+        { "nombre": "Pingüino", "emoji": "🐧", "imagen": "" },
+        { "nombre": "Cocodrilo", "emoji": "🐊", "imagen": "" },
+        { "nombre": "Flamenco", "emoji": "🦩", "imagen": "" },
+        { "nombre": "Canguro", "emoji": "🦘", "imagen": "" },
+        { "nombre": "Tortuga", "emoji": "🐢", "imagen": "" },
+        { "nombre": "Panda", "emoji": "🐼", "imagen": "" },
+        { "nombre": "Ballena", "emoji": "🐳", "imagen": "" },
+        { "nombre": "Búho", "emoji": "🦉", "imagen": "" },
+        { "nombre": "Mariposa", "emoji": "🦋", "imagen": "" },
+        { "nombre": "Camello", "emoji": "🐫", "imagen": "" },
+        { "nombre": "Pez koi", "emoji": "🎏", "imagen": "" }
+      ]
+    },
+    {
+      "nombre": "Comidas",
+      "icono": "🍜",
+      "elementos": [
+        { "nombre": "Pizza", "emoji": "🍕", "imagen": "" },
+        { "nombre": "Sushi", "emoji": "🍣", "imagen": "" },
+        { "nombre": "Ramen", "emoji": "🍜", "imagen": "" },
+        { "nombre": "Taco", "emoji": "🌮", "imagen": "" },
+        { "nombre": "Croissant", "emoji": "🥐", "imagen": "" },
+        { "nombre": "Panqueques", "emoji": "🥞", "imagen": "" },
+        { "nombre": "Pochoclos", "emoji": "🍿", "imagen": "" },
+        { "nombre": "Dona", "emoji": "🍩", "imagen": "" },
+        { "nombre": "Paella", "emoji": "🥘", "imagen": "" },
+        { "nombre": "Hamburguesa", "emoji": "🍔", "imagen": "" },
+        { "nombre": "Helado", "emoji": "🍦", "imagen": "" },
+        { "nombre": "Dumplings", "emoji": "🥟", "imagen": "" },
+        { "nombre": "Sándwich", "emoji": "🥪", "imagen": "" },
+        { "nombre": "Torta", "emoji": "🎂", "imagen": "" }
+      ]
+    },
+    {
+      "nombre": "Lugares",
+      "icono": "🗺️",
+      "elementos": [
+        { "nombre": "Torre de Tokio", "emoji": "🗼", "imagen": "" },
+        { "nombre": "Estatua de la Libertad", "emoji": "🗽", "imagen": "" },
+        { "nombre": "Monte Fuji", "emoji": "🗻", "imagen": "" },
+        { "nombre": "Pirámides", "emoji": "🏜️", "imagen": "" },
+        { "nombre": "Castillo", "emoji": "🏰", "imagen": "" },
+        { "nombre": "Isla desierta", "emoji": "🏝️", "imagen": "" },
+        { "nombre": "Volcán", "emoji": "🌋", "imagen": "" },
+        { "nombre": "Parque de diversiones", "emoji": "🎢", "imagen": "" },
+        { "nombre": "Hospital", "emoji": "🏥", "imagen": "" },
+        { "nombre": "Estadio", "emoji": "🏟️", "imagen": "" },
+        { "nombre": "Templo japonés", "emoji": "⛩️", "imagen": "" },
+        { "nombre": "Camping", "emoji": "🏕️", "imagen": "" },
+        { "nombre": "Circo", "emoji": "🎪", "imagen": "" }
+      ]
+    },
+    {
+      "nombre": "Objetos",
+      "icono": "🧸",
+      "elementos": [
+        { "nombre": "Paraguas", "emoji": "☂️", "imagen": "" },
+        { "nombre": "Reloj de arena", "emoji": "⏳", "imagen": "" },
+        { "nombre": "Llave", "emoji": "🔑", "imagen": "" },
+        { "nombre": "Lupa", "emoji": "🔍", "imagen": "" },
+        { "nombre": "Brújula", "emoji": "🧭", "imagen": "" },
+        { "nombre": "Guitarra", "emoji": "🎸", "imagen": "" },
+        { "nombre": "Cámara de fotos", "emoji": "📷", "imagen": "" },
+        { "nombre": "Tijeras", "emoji": "✂️", "imagen": "" },
+        { "nombre": "Globo", "emoji": "🎈", "imagen": "" },
+        { "nombre": "Vela", "emoji": "🕯️", "imagen": "" },
+        { "nombre": "Imán", "emoji": "🧲", "imagen": "" },
+        { "nombre": "Telescopio", "emoji": "🔭", "imagen": "" },
+        { "nombre": "Abanico", "emoji": "🪭", "imagen": "" },
+        { "nombre": "Linterna de papel", "emoji": "🏮", "imagen": "" }
+      ]
+    },
+    {
+      "nombre": "Profesiones",
+      "icono": "👩‍🔧",
+      "elementos": [
+        { "nombre": "Astronauta", "emoji": "🧑‍🚀", "imagen": "" },
+        { "nombre": "Bombero", "emoji": "🧑‍🚒", "imagen": "" },
+        { "nombre": "Cocinero", "emoji": "🧑‍🍳", "imagen": "" },
+        { "nombre": "Médico", "emoji": "🧑‍⚕️", "imagen": "" },
+        { "nombre": "Piloto", "emoji": "🧑‍✈️", "imagen": "" },
+        { "nombre": "Granjero", "emoji": "🧑‍🌾", "imagen": "" },
+        { "nombre": "Pintor", "emoji": "🧑‍🎨", "imagen": "" },
+        { "nombre": "Científico", "emoji": "🧑‍🔬", "imagen": "" },
+        { "nombre": "Detective", "emoji": "🕵️", "imagen": "" },
+        { "nombre": "Mecánico", "emoji": "🧑‍🔧", "imagen": "" },
+        { "nombre": "Profesor", "emoji": "🧑‍🏫", "imagen": "" },
+        { "nombre": "Cantante", "emoji": "🧑‍🎤", "imagen": "" }
+      ]
+    },
+    {
+      "nombre": "Deportes",
+      "icono": "🏅",
+      "elementos": [
+        { "nombre": "Fútbol", "emoji": "⚽", "imagen": "" },
+        { "nombre": "Tenis", "emoji": "🎾", "imagen": "" },
+        { "nombre": "Básquet", "emoji": "🏀", "imagen": "" },
+        { "nombre": "Surf", "emoji": "🏄", "imagen": "" },
+        { "nombre": "Esquí", "emoji": "⛷️", "imagen": "" },
+        { "nombre": "Boxeo", "emoji": "🥊", "imagen": "" },
+        { "nombre": "Ping pong", "emoji": "🏓", "imagen": "" },
+        { "nombre": "Bowling", "emoji": "🎳", "imagen": "" },
+        { "nombre": "Golf", "emoji": "⛳", "imagen": "" },
+        { "nombre": "Ciclismo", "emoji": "🚴", "imagen": "" },
+        { "nombre": "Natación", "emoji": "🏊", "imagen": "" },
+        { "nombre": "Karate", "emoji": "🥋", "imagen": "" }
+      ]
+    }
+  ]
+}
